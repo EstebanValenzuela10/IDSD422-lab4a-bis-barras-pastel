@@ -1,10 +1,10 @@
 # Informe — Barras y pastel: reporte para gerencia (Práctica 4a-bis)
 
-**Para:** Gerencia de RetailAndina S.A. · **De:** Equipo de Business Intelligence · **Fecha:** ___/___/2026
+**Para:** Gerencia de RetailAndina S.A. · **De:** Equipo de Business Intelligence · **Fecha:** 10/12/2026
 
 ## Resumen ejecutivo
 
-*Escribe 3–4 líneas: qué comparaste (días vs. volumen), qué encontraste y qué decisión permite tomar el reporte.*
+Se compararon los 280 días registrados con el volumen total de ventas de las regiones y sucursales. Sierra concentra más días (168; 60%), pero Costa registra mayores ventas promedio por día: USD 2.212,36 frente a USD 1.588,05. En volumen total, Sierra queda ligeramente por encima con USD 266.792 frente a USD 247.784. Gerencia puede revisar qué prácticas explican el mayor promedio diario de Costa antes de decidir si conviene replicarlas.
 
 ## 1. Tablas de frecuencia
 
@@ -12,61 +12,76 @@
 
 | Región | Frecuencia absoluta | Frecuencia relativa |
 |---|---:|---:|
-| | | |
-| | | |
-| **Total** | | |
+| Sierra | 168 | 0,60 (60%) |
+| Costa | 112 | 0,40 (40%) |
+| **Total** | **280** | **1,00 (100%)** |
 
 ### Por sucursal
 
 | Sucursal | Frecuencia absoluta | Frecuencia relativa |
 |---|---:|---:|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| **Total** | | |
+| Quito Norte | 56 | 0,20 (20%) |
+| Quito Sur | 56 | 0,20 (20%) |
+| Guayaquil Centro | 56 | 0,20 (20%) |
+| Guayaquil Norte | 56 | 0,20 (20%) |
+| Cuenca | 56 | 0,20 (20%) |
+| **Total** | **280** | **1,00 (100%)** |
 
-*Verifica en voz alta: las absolutas suman 280 y las relativas suman 1.0. Escribe 2–3 líneas: ¿qué mide la frecuencia de días y qué NO mide?*
+Las frecuencias absolutas suman **280 registros** y las relativas **1,00 (100%)**. La frecuencia cuenta los días registrados por categoría; no mide cuántos dólares se vendieron, cuántos clientes compraron ni el valor promedio por día.
 
 ## 2. Barras de días
 
-*Incluye los dos gráficos (región y sucursal). Para cada uno, 2–3 líneas: qué se ve de un vistazo y qué reglas del buen gráfico aplicaste (título, ejes con unidades, escala desde cero).*
+### Días por región
+
+![Días registrados por región](figuras/barras_dias_region.png)
+
+Sierra aporta 168 de los 280 días (60%) y Costa 112 (40%). El título y los ejes identifican la medida; las barras parten de cero para que la diferencia de frecuencia se compare con una escala clara.
+
+### Días por sucursal
+
+![Días registrados por sucursal](figuras/barras_dias_sucursal.png)
+
+Las cinco sucursales tienen 56 días registrados cada una (20% del total), por lo que este conteo no muestra diferencias entre ellas. Se usaron barras horizontales para leer mejor los nombres y una escala desde cero, con el eje expresado en días.
 
 ## 3. Días vs. volumen
 
-Completa la tabla:
-
-| Región | Días | % días | Ventas (USD) | % volumen | Venta media por día |
+| Región | Días | % días | Ventas (USD) | % volumen | Venta media por día (USD) |
 |---|---:|---:|---:|---:|---:|
-| Sierra | | | | | |
-| Costa | | | | | |
-| **Total** | | | | | |
+| Sierra | 168 | 60,00% | 266.792 | 51,85% | 1.588,05 |
+| Costa | 112 | 40,00% | 247.784 | 48,15% | 2.212,36 |
+| **Total** | **280** | **100,00%** | **514.576** | **100,00%** | **1.837,77** |
 
-*Responde en 3–4 líneas: ¿qué región tiene más días? ¿Cuál vende más por día? ¿Por qué no coincide la respuesta? Declara la base (días o dólares).*
+Sierra tiene más días registrados: 168 frente a 112. Sin embargo, usando como base los **días**, Costa vende más por día: USD 2.212,36 frente a USD 1.588,05. Sierra supera a Costa en dólares totales por tener más días registrados, aunque su venta media diaria sea menor.
 
 ## 4. Barras de volumen
 
-*Incluye las barras por región y por sucursal. Para cada una, 2–3 líneas: qué se ve, por qué las sucursales están ordenadas y por qué son horizontales.*
+### Ventas por región
+
+![Ventas totales por región](figuras/barras_volumen_region.png)
+
+Con base en el volumen total, Sierra registra USD 266.792 (51,85%) y Costa USD 247.784 (48,15%). La escala comienza en cero y el eje indica ventas en USD; las barras se ordenan de mayor a menor para facilitar la comparación.
+
+### Ventas por sucursal
+
+![Ventas totales por sucursal](figuras/barras_volumen_sucursal.png)
+
+Guayaquil Centro lidera con USD 130.917, seguida de Guayaquil Norte con USD 116.867; Cuenca registra USD 72.471. Las barras horizontales ordenadas por volumen facilitan comparar los montos y leer los nombres de las cinco sucursales.
 
 ## 5. Pasteles
 
-- **Pastel por región:** inclúyelo y escribe una frase: ¿aporta algo frente a las barras?
-- **Pastel por sucursal:** inclúyelo y explica por qué no permite comparar bien. ¿Qué gráfico usarías en su lugar?
+### Proporción de días por región
+
+![Proporción de días por región](figuras/pastel_dias_region.png)
+
+Sierra representa el 60% de los días y Costa el 40%. El pastel muestra la proporción del total, pero aporta poca información adicional frente a las barras, que permiten comparar las cantidades con más facilidad.
+
+### Proporción de ventas por sucursal
+
+![Proporción de ventas por sucursal](figuras/pastel_volumen_sucursal.png)
+
+Guayaquil Centro representa el 25,44% del volumen y Guayaquil Norte el 22,71%: la diferencia es de 2,73 puntos porcentuales. Con cinco porciones, comparar ángulos y tamaños es menos preciso; para comparar sucursales conviene usar las barras horizontales ordenadas por ventas.
 
 ## 6. Interpretación para gerencia
 
-*Responde en 3–4 líneas: ¿qué región vende más por día, por qué no coincide con la que tiene más días y qué haría gerencia con esta información?*
+Costa vende más por día registrado: USD 2.212,36, frente a USD 1.588,05 en Sierra. Sierra, no obstante, suma más ventas totales (USD 266.792) porque reúne más días registrados (168 frente a 112). Gerencia puede investigar qué condiciones acompañan el mayor promedio diario de Costa y evaluar si son replicables, comparando resultados con la misma base de días.
 
-## Checklist antes de entregar
-
-- [ ] Las tablas cierran en 280 y 1.0.
-- [ ] Los títulos dicen qué se muestra.
-- [ ] Los ejes tienen unidades.
-- [ ] Las barras arrancan en cero.
-- [ ] Las barras de sucursal están ordenadas y son horizontales.
-- [ ] El pastel de región tiene una frase de evaluación.
-- [ ] El pastel de sucursal tiene un diagnóstico.
-- [ ] Cada gráfico tiene 2–3 líneas de interpretación con cifras.
-- [ ] El código corre desde la raíz del repositorio.
-- [ ] Los gráficos están guardados en `figuras/`.
